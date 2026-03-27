@@ -11,6 +11,7 @@ class Calculator:
         # TODO(aluno): implementar multiplicacao.
        return a * b 
 
+    
     def divide(self, a: float, b: float) -> float:
         # TODO(aluno): implementar divisao e tratar divisao por zero.
         if b == 0: 
